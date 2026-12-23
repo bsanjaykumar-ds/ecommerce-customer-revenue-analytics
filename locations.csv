@@ -1,0 +1,39 @@
+location_id,city,state,region
+1,Chennai,Tamil Nadu,South
+2,  Coimbatore,Tamil Nadu,South
+3,Madurai,Tamil Nadu,South
+4,Bengaluru,Karnataka,South
+5,Mysuru,Karnataka,South
+6,Mangaluru,Karnataka,South
+7,Kochi,Kerala,South
+8,Thiruvananthapuram,Kerala,South
+9,Hyderabad,Telangana,South
+10,Warangal,Telangana,South
+11,Visakhapatnam,Andhra Pradesh,South
+12,Vijayawada,Andhra Pradesh,South
+13,Mumbai,Maharashtra,West
+14,Pune,Maharashtra,West
+15,Nagpur,Maharashtra,West
+16,Nashik,Maharashtra,West
+17,Ahmedabad,Gujarat,West
+18,Surat,Gujarat,West
+19,Vadodara,Gujarat,West
+20,Panaji,Goa,West
+21,New Delhi,Delhi,North
+22,Lucknow,Uttar Pradesh,North
+23,noida,Uttar Pradesh,North
+24,Kanpur,Uttar Pradesh,North
+25,Jaipur,Rajasthan,North
+26,Udaipur,Rajasthan,North
+27,Ludhiana,Punjab,North
+28,AMRITSAR,Punjab,North
+29,Gurugram,Haryana,North
+30,Kolkata,West Bengal,East
+31,Siliguri,West Bengal,East
+32,Bhubaneswar,Odisha,East
+33,Patna  ,Bihar,East
+34,Ranchi,Jharkhand,East
+35,Indore,Madhya Pradesh,Central
+36,Bhopal,Madhya Pradesh,Central
+37,Raipur,Chhattisgarh,Central
+38,GUWAHATI,Assam,Northeast

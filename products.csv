@@ -1,0 +1,201 @@
+product_id,product_name,category,sub_category,brand,cost_price,list_price,launch_date
+1,Voltix Wireless Earbuds A01,Electronics,Wireless Earbuds,Voltix,3247.09,3809,2023-10-06
+2,Voltix Smartwatch A02,Electronics,Smartwatch,,1173.83,1229,2023-09-09
+3,Zenbyte Bluetooth Speaker A03,Electronics,Bluetooth Speaker,Zenbyte,10591.2,11889,2023-10-02
+4,Zenbyte Power Bank A04,ELECTRONICS,Power Bank,Zenbyte,2595.04,3049,2023-06-12
+5,Zenbyte Smartphone A05,Electronics,Smartphone,Zenbyte,11629.23,13419,2023-08-20
+6,Aurion Tablet A06,Electronics,Tablet,Aurion,5214.03,5559,2023-03-23
+7,Zenbyte Webcam A07,Electronics,Webcam,Zenbyte,6446.67,7169,2023-10-25
+8,Zenbyte Wireless Earbuds B08,Electronics,Wireless Earbuds,Zenbyte,19569.54,21799,2023-05-08
+9,Zenbyte Smartwatch B09,Electronics,Smartwatch,Zenbyte,1475.52,1709,2025-09-06
+10,Voltix Bluetooth Speaker B10,Electronics,Bluetooth Speaker,Voltix,1301.82,1499,2023-11-29
+11,Zenbyte Power Bank B11,Electronics,Power Bank,Zenbyte,19757.99,21579,2023-11-22
+12,Aurion Smartphone B12,Electronics,Smartphone,Aurion,3508.42,4209,2023-06-16
+13,Voltix Tablet B13,Electronics,Tablet,Voltix,4003.33,4299,2023-07-23
+14,Zenbyte Webcam B14,Electronics,Webcam,,3269.31,3789,2023-10-04
+15,Zenbyte Wireless Earbuds C15,Electronics,Wireless Earbuds,Zenbyte,11183.81,12649,2023-11-20
+16,Voltix Smartwatch C16,Electronics,Smartwatch,Voltix,7442.73,8469,2023-10-27
+17,Voltix Bluetooth Speaker C17,Electronics ,Bluetooth Speaker,Voltix,813.38,929,2023-10-08
+18,Aurion Power Bank C18,Electronics,Power Bank,Aurion,8261.66,9119,2025-08-18
+19,Aurion Smartphone C19,Electronics,Smartphone,Aurion,1165.0,1429,2023-07-24
+20,Aurion Tablet C20,Electronics,Tablet,Aurion,4059.84,4229,2023-08-29
+21,Voltix Webcam C21,Electronics,Webcam,Voltix,6230.53,7239,2023-10-03
+22,Voltix Wireless Earbuds D22,Electronics,Wireless Earbuds,Voltix,2222.31,2449,2023-07-21
+23,Aurion Smartwatch D23,Electronics,Smartwatch,Aurion,1645.3,1829,2023-06-07
+24,Zenbyte Bluetooth Speaker D24,ELECTRONICS,Bluetooth Speaker,Zenbyte,1824.21,1949,2023-11-04
+25,Zenbyte Power Bank D25,Electronics,Power Bank,Zenbyte,2018.07,2359,2023-04-12
+26,Voltix Smartphone D26,Electronics,Smartphone,Voltix,10140.63,11809,2023-07-20
+27,Aurion Tablet D27,Electronics,Tablet,Aurion,12036.25,13039,2025-06-17
+28,Voltix Webcam D28,Electronics,Webcam,Voltix,1148.3,1209,2023-09-08
+29,Aurion Wireless Earbuds E29,Electronics,Wireless Earbuds,Aurion,1359.85,1529,2023-12-04
+30,Voltix Smartwatch E30,Electronics,Smartwatch,Voltix,7589.78,8859,2023-03-01
+31,Aurion Bluetooth Speaker E31,Electronics,Bluetooth Speaker,Aurion,2171.49,2429,2023-08-07
+32,Aurion Power Bank E32,Electronics,Power Bank,Aurion,1155.97,1209,2023-05-03
+33,Zenbyte Smartphone E33,Electronics,Smartphone,Zenbyte,16628.24,17779,2023-06-14
+34,Voltix Tablet E34,Electronics,Tablet,Voltix,19689.56,21689,2023-04-05
+35,Zenbyte Webcam E35,Electronics,Webcam,Zenbyte,3546.17,3939,2023-01-29
+36,Voltix Wireless Earbuds F36,Electronics,Wireless Earbuds,Voltix,14788.0,17439,2025-04-12
+37,Zenbyte Smartwatch F37,Electronics,Smartwatch,Zenbyte,5544.92,6029,2023-04-21
+38,Aurion Bluetooth Speaker F38,Electronics,Bluetooth Speaker,Aurion,9961.16,10869,2023-11-05
+39,Aurion Power Bank F39,Electronics,Power Bank,Aurion,5717.16,7059,2023-06-05
+40,Voltix Smartphone F40,Electronics,Smartphone,Voltix,1047.55,1189,2023-08-22
+41,Northline Men T-Shirt A01,FASHION,Men T-Shirt,Northline,559.07,1169,2023-01-15
+42,Kaari Women Kurti A02,Fashion,Women Kurti,Kaari,289.14,499,2023-02-22
+43,Northline Jeans A03,fashion,Jeans,Northline,1607.14,2979,2023-03-03
+44,Kaari Sneakers A04,Fashion,Sneakers,Kaari,764.27,1439,2023-05-05
+45,Urbanloom Handbag A05,Fashion,Handbag,Urbanloom,574.43,1139,2023-12-12
+46,Urbanloom Jacket A06,Fashion,Jacket,Urbanloom,430.08,1149,2023-01-30
+47,Kaari Saree A07,fashion,Saree,Kaari,870.35,1389,2023-12-04
+48,Northline Men T-Shirt B08,FASHION,Men T-Shirt,Northline,442.89,819,2023-04-07
+49,Northline Women Kurti B09,fashion,Women Kurti,Northline,195.55,419,2025-01-05
+50,Northline Jeans B10,Fashion,Jeans,Northline,313.91,549,2023-04-24
+51,Urbanloom Sneakers B11,Fashion,Sneakers,Urbanloom,898.5,1719,2023-09-20
+52,Northline Handbag B12,Fashion,Handbag,Northline,997.76,2119,2023-08-10
+53,Northline Jacket B13,Fashion,Jacket,Northline,374.48,659,2023-02-20
+54,Kaari Saree B14,Fashion,Saree,Kaari,504.4,899,2023-06-15
+55,Northline Men T-Shirt C15,Fashion,Men T-Shirt,Northline,378.26,799,2023-08-17
+56,Urbanloom Women Kurti C16,Fashion,Women Kurti,Urbanloom,641.58,1229,2023-12-23
+57,Northline Jeans C17,Fashion,Jeans,Northline,314.25,579,2023-04-18
+58,Kaari Sneakers C18,Fashion,Sneakers,Kaari,1763.72,3449,2026-01-10
+59,Northline Handbag C19,Fashion,Handbag,Northline,1405.36,2779,2023-11-17
+60,Kaari Jacket C20,Fashion,Jacket,Kaari,1156.23,2139,2023-04-24
+61,Kaari Saree C21,Fashion,Saree,Kaari,216.73,489,2023-05-15
+62,Kaari Men T-Shirt D22,Fashion,Men T-Shirt,Kaari,1799.94,3059,2023-04-05
+63,Urbanloom Women Kurti D23,Fashion,Women Kurti,Urbanloom,1284.88,2429,2023-02-14
+64,Northline Jeans D24,Fashion,Jeans,Northline,845.19,1469,2023-03-06
+65,Urbanloom Sneakers D25,Fashion,Sneakers,Urbanloom,1165.28,2159,2023-04-22
+66,Kaari Handbag D26,Fashion,Handbag,Kaari,276.21,549,2023-06-30
+67,Urbanloom Jacket D27,Fashion,Jacket,Urbanloom,262.93,539,2026-04-30
+68,Urbanloom Saree D28,Fashion,Saree,Urbanloom,674.03,1199,2023-10-03
+69,Kaari Men T-Shirt E29,Fashion,Men T-Shirt,Kaari,332.22,619,2023-01-10
+70,Northline Women Kurti E30,Fashion,Women Kurti,Northline,1031.23,1989,2023-06-06
+71,Urbanloom Jeans E31,Fashion,Jeans,Urbanloom,1632.08,2999,2023-12-17
+72,Urbanloom Sneakers E32,Fashion,Sneakers,Urbanloom,571.5,1159,2023-04-23
+73,Northline Handbag E33,FASHION,Handbag,Northline,415.54,749,2023-06-29
+74,Urbanloom Jacket E34,Fashion,Jacket,Urbanloom,684.46,1339,2023-10-30
+75,Urbanloom Saree E35,Fashion,Saree,Urbanloom,279.22,549,2023-01-03
+76,Northline Men T-Shirt F36,Fashion,Men T-Shirt,Northline,820.92,1459,2026-02-07
+77,Kaari Women Kurti F37,Fashion,Women Kurti,Kaari,1108.78,2199,2023-06-18
+78,Kaari Jeans F38,Fashion,Jeans,,1337.0,2419,2023-02-09
+79,Kaari Sneakers F39,Fashion,Sneakers,Kaari,727.29,1269,2023-03-25
+80,Northline Handbag F40,Fashion,Handbag,Northline,808.23,1479,2023-11-09
+81,Urbanloom Jacket F41,Fashion,Jacket,,529.44,1009,2023-05-15
+82,Northline Saree F42,FASHION,Saree,Northline,442.07,1069,2023-11-09
+83,Urbanloom Men T-Shirt G43,Fashion,Men T-Shirt,Urbanloom,864.44,2019,2023-03-27
+84,Northline Women Kurti G44,Fashion,Women Kurti,Northline,252.52,469,2023-02-07
+85,Kaari Jeans G45,Fashion,Jeans,Kaari,1365.85,2399,2026-04-07
+86,Gharko Mixer Grinder A01,Home & Kitchen,Mixer Grinder,Gharko,3777.76,5739,2023-02-26
+87,Gharko Cookware Set A02,Home & Kitchen,Cookware Set,Gharko,321.21,429,2023-07-14
+88,Gharko Bedsheet A03,Home & Kitchen,Bedsheet,Gharko,206.53,309,2023-10-27
+89,Gharko Water Bottle A04,Home & Kitchen,Water Bottle,Gharko,1176.28,1869,2023-10-17
+90,Nestique Table Lamp A05,Home & Kitchen,Table Lamp,Nestique,500.56,739,2023-09-22
+91,Cookwell Air Fryer A06,Home & Kitchen,Air Fryer,Cookwell,3001.41,4519,2023-06-27
+92,Gharko Storage Box A07,Home & Kitchen,Storage Box,Gharko,321.62,559,2023-08-20
+93,Nestique Mixer Grinder B08,Home & Kitchen,Mixer Grinder,Nestique,738.98,1029,2023-01-03
+94,Nestique Cookware Set B09,Home & Kitchen,Cookware Set,Nestique,1095.34,1489,2026-02-21
+95,Gharko Bedsheet B10,Home & Kitchen,Bedsheet,Gharko,4456.83,5809,2023-01-19
+96,Cookwell Water Bottle B11,Home & Kitchen,Water Bottle,Cookwell,3963.73,5389,2023-10-31
+97,Gharko Table Lamp B12,Home & Kitchen,Table Lamp,Gharko,2397.24,3539,2023-10-16
+98,Nestique Air Fryer B13,HOME & KITCHEN,Air Fryer,Nestique,276.35,399,2023-10-08
+99,Gharko Storage Box B14,home & kitchen,Storage Box,Gharko,3733.69,4619,2023-07-05
+100,Cookwell Mixer Grinder C15,Home & Kitchen,Mixer Grinder,Cookwell,1462.78,2199,2023-05-19
+101,Gharko Cookware Set C16,Home & Kitchen,Cookware Set,Gharko,842.11,1269,2023-02-20
+102,Nestique Bedsheet C17,Home & Kitchen,Bedsheet,Nestique,559.75,879,2023-03-25
+103,Cookwell Water Bottle C18,Home & Kitchen,Water Bottle,Cookwell,665.97,909,2025-04-28
+104,Gharko Table Lamp C19,Home & Kitchen,Table Lamp,Gharko,4106.32,6309,2023-11-04
+105,Nestique Air Fryer C20,Home & Kitchen,Air Fryer,,506.04,769,2023-12-12
+106,Cookwell Storage Box C21,Home & Kitchen,Storage Box,Cookwell,1468.14,2299,2023-07-19
+107,Nestique Mixer Grinder D22,Home & Kitchen,Mixer Grinder,Nestique,1536.26,2149,2023-03-05
+108,Cookwell Cookware Set D23,Home & Kitchen,Cookware Set,Cookwell,319.8,499,2023-07-01
+109,Cookwell Bedsheet D24,Home & Kitchen,Bedsheet,Cookwell,247.95,399,2023-08-18
+110,Gharko Water Bottle D25,Home & Kitchen,Water Bottle,Gharko,1897.57,2949,2023-07-08
+111,Cookwell Table Lamp D26,Home & Kitchen,Table Lamp,Cookwell,294.7,399,2023-03-02
+112,Cookwell Air Fryer D27,Home & Kitchen,Air Fryer,,1224.3,1889,2026-02-02
+113,Cookwell Storage Box D28,Home & Kitchen,Storage Box,Cookwell,443.76,599,2023-12-07
+114,Gharko Mixer Grinder E29,Home & Kitchen,Mixer Grinder,Gharko,1445.9,2029,2023-02-04
+115,Gharko Cookware Set E30,Home & Kitchen,Cookware Set,Gharko,1389.69,1749,2023-07-23
+116,Cookwell Bedsheet E31,Home & Kitchen,Bedsheet,Cookwell,2214.61,3359,2023-07-08
+117,Nestique Water Bottle E32,Home & Kitchen,Water Bottle,Nestique,1361.64,1919,2023-06-27
+118,Cookwell Table Lamp E33,Home & Kitchen,Table Lamp,Cookwell,229.75,379,2023-02-13
+119,Nestique Air Fryer E34,Home & Kitchen,Air Fryer,Nestique,736.18,1039,2023-08-25
+120,Gharko Storage Box E35,Home & Kitchen,Storage Box,Gharko,520.65,779,2023-08-30
+121,Purevia Face Serum A01,Beauty,Face Serum,Purevia,203.51,389,2023-10-02
+122,Vedaleaf Sunscreen A02,Beauty,Sunscreen,,137.79,299,2023-04-24
+123,Glowra Shampoo A03,Beauty,Shampoo,Glowra,276.68,569,2023-12-04
+124,Glowra Lipstick A04,Beauty,Lipstick,Glowra,395.52,759,2023-09-20
+125,Vedaleaf Perfume A05,Beauty,Perfume,Vedaleaf,301.56,629,2023-10-08
+126,Vedaleaf Trimmer A06,Beauty,Trimmer,Vedaleaf,490.02,1119,2023-12-22
+127,Vedaleaf Face Serum B07,Beauty,Face Serum,Vedaleaf,754.51,1539,2023-02-12
+128,Glowra Sunscreen B08,Beauty,Sunscreen,Glowra,411.86,819,2023-02-13
+129,Vedaleaf Shampoo B09,Beauty,Shampoo,Vedaleaf,335.51,599,2025-08-04
+130,Glowra Lipstick B10,Beauty,Lipstick,Glowra,311.3,599,2023-01-05
+131,Glowra Perfume B11,Beauty,Perfume,Glowra,843.33,1809,2023-07-16
+132,Glowra Trimmer B12,Beauty,Trimmer,Glowra,1044.77,2189,2023-09-04
+133,Glowra Face Serum C13,Beauty,Face Serum,Glowra,662.46,1489,2023-08-28
+134,Purevia Sunscreen C14,Beauty,Sunscreen,Purevia,467.88,989,2023-08-13
+135,Glowra Shampoo C15,Beauty,Shampoo,Glowra,779.56,1719,2023-03-30
+136,Glowra Lipstick C16,Beauty,Lipstick,Glowra,135.88,289,2023-10-19
+137,Glowra Perfume C17,Beauty,Perfume,Glowra,807.56,1779,2023-11-24
+138,Glowra Trimmer C18,Beauty,Trimmer,Glowra,91.65,209,2025-10-30
+139,Purevia Face Serum D19,Beauty,Face Serum,Purevia,214.21,359,2023-10-16
+140,Glowra Sunscreen D20,Beauty,Sunscreen,Glowra,676.62,1369,2023-01-21
+141,Glowra Shampoo D21,Beauty,Shampoo,Glowra,442.16,1069,2023-10-05
+142,Vedaleaf Lipstick D22,Beauty,Lipstick,Vedaleaf,135.65,329,2023-01-15
+143,Vedaleaf Perfume D23,Beauty,Perfume,Vedaleaf,784.46,1539,2023-08-15
+144,Purevia Trimmer D24,Beauty,Trimmer,Purevia,158.83,319,2023-09-22
+145,Glowra Face Serum E25,Beauty,Face Serum,Glowra,1152.58,2099,2023-09-13
+146,Vedaleaf Sunscreen E26,beauty,Sunscreen,Vedaleaf,401.06,879,2023-01-20
+147,Glowra Shampoo E27,Beauty,Shampoo,Glowra,476.51,1099,2025-07-05
+148,Glowra Lipstick E28,Beauty,Lipstick,Glowra,164.85,309,2023-08-02
+149,Vedaleaf Perfume E29,Beauty,Perfume,Vedaleaf,640.71,1309,2023-11-11
+150,Vedaleaf Trimmer E30,Beauty,Trimmer,,119.64,289,2023-07-14
+151,Stridex Yoga Mat A01,Sports & Fitness,Yoga Mat,Stridex,872.95,1439,2023-04-03
+152,Akhada Dumbbell Set A02,Sports & Fitness,Dumbbell Set,Akhada,2460.15,3839,2023-06-16
+153,Akhada Cricket Bat A03,Sports & Fitness,Cricket Bat,Akhada,505.64,899,2023-02-16
+154,Stridex Running Shorts A04,Sports & Fitness,Running Shorts,Stridex,286.22,439,2023-02-03
+155,Stridex Fitness Band A05,Sports & Fitness,Fitness Band,Stridex,616.97,959,2023-05-25
+156,Akhada Yoga Mat B06,Sports & Fitness,Yoga Mat,Akhada,644.83,919,2023-10-30
+157,Stridex Dumbbell Set B07,Sports & Fitness,Dumbbell Set,Stridex,1058.77,1479,2023-11-28
+158,Stridex Cricket Bat B08,Sports & Fitness,Cricket Bat,Stridex,523.16,929,2023-02-23
+159,Stridex Running Shorts B09,Sports & Fitness,Running Shorts,Stridex,911.87,1419,2025-12-18
+160,Akhada Fitness Band B10,Sports & Fitness,Fitness Band,Akhada,1106.48,1759,2023-08-22
+161,Stridex Yoga Mat C11,Sports & Fitness,Yoga Mat,Stridex,953.02,1329,2023-10-11
+162,Akhada Dumbbell Set C12,Sports & Fitness,Dumbbell Set,Akhada,518.43,799,2023-08-14
+163,Akhada Cricket Bat C13,Sports & Fitness,Cricket Bat,Akhada,2087.85,3309,2023-09-23
+164,Akhada Running Shorts C14,Sports & Fitness,Running Shorts,Akhada,859.04,1229,2023-07-01
+165,Stridex Fitness Band C15,Sports & Fitness,Fitness Band,Stridex,1816.86,2899,2023-04-24
+166,Akhada Yoga Mat D16,Sports & Fitness,Yoga Mat,Akhada,235.34,349,2023-10-31
+167,Akhada Dumbbell Set D17,Sports & Fitness,Dumbbell Set,Akhada,293.73,479,2023-05-01
+168,Stridex Cricket Bat D18,Sports & Fitness,Cricket Bat,Stridex,242.29,319,2025-12-20
+169,Akhada Running Shorts D19,Sports & Fitness,Running Shorts,Akhada,510.03,829,2023-03-28
+170,Akhada Fitness Band D20,Sports & Fitness,Fitness Band,Akhada,338.65,419,2023-06-30
+171,Pagecraft Fiction Novel A01,Books,Fiction Novel,Pagecraft,681.67,899,2023-06-02
+172,Inkpress Exam Guide A02,Books,Exam Guide,Inkpress,445.33,519,2023-09-29
+173,Inkpress Self-Help Book A03,Books,Self-Help Book,Inkpress,375.68,479,2023-08-31
+174,Inkpress Cookbook A04,Books,Cookbook,Inkpress,290.42,389,2023-09-14
+175,Inkpress Children Book A05,Books,Children Book,Inkpress,467.33,669,2023-12-11
+176,Pagecraft Fiction Novel B06,BOOKS,Fiction Novel,Pagecraft,484.27,679,2023-08-23
+177,Inkpress Exam Guide B07,Books,Exam Guide,Inkpress,271.92,339,2023-04-29
+178,Inkpress Self-Help Book B08,Books,Self-Help Book,Inkpress,444.14,579,2023-06-22
+179,Inkpress Cookbook B09,Books,Cookbook,Inkpress,164.58,199,2026-03-30
+180,Pagecraft Children Book B10,Books,Children Book,Pagecraft,171.32,229,2023-01-17
+181,Inkpress Fiction Novel C11,Books,Fiction Novel,Inkpress,385.98,429,2023-06-26
+182,Inkpress Exam Guide C12,Books,Exam Guide,Inkpress,196.29,239,2023-01-31
+183,Pagecraft Self-Help Book C13,Books,Self-Help Book,Pagecraft,379.69,479,2023-08-18
+184,Pagecraft Cookbook C14,Books,Cookbook,Pagecraft,140.34,169,2023-10-02
+185,Pagecraft Children Book C15,Books,Children Book,Pagecraft,212.25,279,2023-07-14
+186,Playnest Building Blocks A01,Toys,Building Blocks,Playnest,860.66,1599,2023-06-23
+187,Playnest RC Car A02,Toys,RC Car,Playnest,1524.09,2249,2023-07-01
+188,Playnest Board Game A03,Toys,Board Game,Playnest,389.45,569,2023-11-03
+189,Playnest Soft Toy A04,Toys,Soft Toy,Playnest,1465.48,2299,2023-05-24
+190,Playnest Puzzle A05,Toys,Puzzle,Playnest,343.12,569,2023-03-05
+191,Playnest Building Blocks B06,Toys,Building Blocks,Playnest,1438.95,2349,2023-01-09
+192,Playnest RC Car B07,Toys,RC Car,Playnest,681.36,1059,2023-04-21
+193,Playnest Board Game B08,Toys,Board Game,Playnest,863.17,1369,2023-04-11
+194,Tinkero Soft Toy B09,Toys,Soft Toy,Tinkero,646.34,1119,2026-05-08
+195,Tinkero Puzzle B10,Toys,Puzzle,Tinkero,1687.54,2219,2023-04-13
+196,Tinkero Building Blocks C11,Toys,Building Blocks,Tinkero,1150.69,1659,2023-01-27
+197,Playnest RC Car C12,Toys,RC Car,Playnest,1026.58,1469,2023-08-22
+198,Tinkero Board Game C13,Toys,Board Game,Tinkero,681.96,1219,2023-02-08
+199,Tinkero Soft Toy C14,Toys,Soft Toy,Tinkero,279.41,509,2023-12-16
+200,Tinkero Puzzle C15,Toys,Puzzle,Tinkero,418.38,579,2023-04-18
